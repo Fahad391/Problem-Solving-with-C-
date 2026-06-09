@@ -1,0 +1,10 @@
+                         Weather Monitoring System
+
+What it'll do:
+
+It tracks data for 2 different cities.
+For each city, it tracks data over 3 days.
+For each day, it takes 4 hourly readings (e.g., 8 AM, 12 PM, 4 PM, 8 PM)
+
+We'll use a 3D array: [Cities][Days][Hours]. 
+A for loop for the outer layers, a while loop for the innermost data retrieval, and a pointer to navigate through the entire memory block.
